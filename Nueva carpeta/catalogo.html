@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Seis lugares y experiencias imperdibles del Salar de Uyuni, con detalles y consejos.">
+<title>Catálogo | Uyuni Blanco, guía del Salar de Uyuni</title>
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+<header>
+<nav class="navbar navbar-expand-lg fixed-top nav-uyuni">
+<div class="container">
+<a class="navbar-brand" href="index.html"><img src="img/favicon.svg" alt="" width="30" height="30" class="me-2">Uyuni Blanco</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1"><li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li><li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li><li class="nav-item"><a class="nav-link active" href="catalogo.html" aria-current="page">Catálogo</a></li><li class="nav-item"><a class="nav-link" href="recursos.html">Recursos</a></li><li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+<li class="nav-item ms-lg-2"><button id="tema" class="btn btn-sm btn-outline-light" type="button" aria-label="Cambiar entre tema claro y oscuro"><i class="bi bi-moon-stars"></i></button></li>
+</ul></div></div></nav>
+</header>
+<main>
+<section class="cabecera"><div class="container"><h1>Lugares y experiencias</h1><p class="lead">Seis paradas para entender el Salar de Uyuni. Filtra por categoría.</p></div></section>
+<section class="py-5"><div class="container">
+<div class="d-flex flex-wrap gap-2 mb-4" role="group" aria-label="Filtrar por categoría">
+<button type="button" class="btn btn-filtro active" data-filtro="todos">Todos</button><button type="button" class="btn btn-filtro" data-filtro="lugares">Lugares</button><button type="button" class="btn btn-filtro" data-filtro="naturaleza">Naturaleza</button><button type="button" class="btn btn-filtro" data-filtro="cultura">Cultura</button></div>
+<div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4" id="lista"><div class="col tarjeta" data-cat="lugares"><article class="card h-100"><img src="img/card1.svg" class="card-img-top" alt="Ilustración de Isla Incahuasi"><div class="card-body d-flex flex-column"><span class="badge etiqueta mb-2 align-self-start">Lugares</span><h2 class="h5 card-title">Isla Incahuasi</h2><p class="card-text">Un afloramiento rocoso en medio del salar, cubierto de cactus gigantes.</p><button type="button" class="btn btn-sol mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#detalle" data-titulo="Isla Incahuasi" data-texto="Incahuasi se levanta como una isla en el centro del salar. Su cima ofrece una vista panorámica de 360 grados, y sus cactus pueden superar los 10 metros de alto. Se dice que crecen cerca de 1 cm por año, por lo que muchos tienen siglos de edad." data-consejo="Cuida el sendero: no arranques ni toques los cactus." data-img="img/card1.svg">Ver detalles</button></div></article></div><div class="col tarjeta" data-cat="cultura"><article class="card h-100"><img src="img/card2.svg" class="card-img-top" alt="Ilustración de Cementerio de trenes"><div class="card-body d-flex flex-column"><span class="badge etiqueta mb-2 align-self-start">Cultura</span><h2 class="h5 card-title">Cementerio de trenes</h2><p class="card-text">Locomotoras oxidadas del ferrocarril minero, a pocos kilómetros de Uyuni.</p><button type="button" class="btn btn-sol mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#detalle" data-titulo="Cementerio de trenes" data-texto="A unos 3 km de la ciudad de Uyuni descansan locomotoras y vagones abandonados desde la caída de la minería en la región. Hoy son un museo al aire libre, ideal para fotografía y para entender el pasado ferroviario de Bolivia." data-consejo="Ve temprano o al atardecer: la luz resalta el óxido." data-img="img/card2.svg">Ver detalles</button></div></article></div><div class="col tarjeta" data-cat="naturaleza"><article class="card h-100"><img src="img/card3.svg" class="card-img-top" alt="Ilustración de Ojos de sal"><div class="card-body d-flex flex-column"><span class="badge etiqueta mb-2 align-self-start">Naturaleza</span><h2 class="h5 card-title">Ojos de sal</h2><p class="card-text">Burbujeos de agua que emergen desde el subsuelo del salar.</p><button type="button" class="btn btn-sol mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#detalle" data-titulo="Ojos de sal" data-texto="Los ojos de sal son puntos donde el agua subterránea sube y burbujea en la superficie. Forman pequeños círculos de agua dentro de la costra blanca." data-consejo="Mantente en las zonas indicadas por tu guía." data-img="img/card3.svg">Ver detalles</button></div></article></div><div class="col tarjeta" data-cat="cultura"><article class="card h-100"><img src="img/card4.svg" class="card-img-top" alt="Ilustración de Colchani y la sal"><div class="card-body d-flex flex-column"><span class="badge etiqueta mb-2 align-self-start">Cultura</span><h2 class="h5 card-title">Colchani y la sal</h2><p class="card-text">Comunidad donde la sal se cosecha y se procesa de forma artesanal.</p><button type="button" class="btn btn-sol mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#detalle" data-titulo="Colchani y la sal" data-texto="Colchani, en el borde del salar, es el punto donde familias extraen y secan la sal en montículos cónicos. Allí se aprende cómo se refina y se empaca para su venta." data-consejo="Compra directamente a las familias productoras." data-img="img/card4.svg">Ver detalles</button></div></article></div><div class="col tarjeta" data-cat="naturaleza"><article class="card h-100"><img src="img/card5.svg" class="card-img-top" alt="Ilustración de Efecto espejo"><div class="card-body d-flex flex-column"><span class="badge etiqueta mb-2 align-self-start">Naturaleza</span><h2 class="h5 card-title">Efecto espejo</h2><p class="card-text">El salar cubierto por una capa fina de agua refleja todo el cielo.</p><button type="button" class="btn btn-sol mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#detalle" data-titulo="Efecto espejo" data-texto="Entre diciembre y marzo, las lluvias dejan una película de agua de pocos centímetros sobre la superficie casi plana del salar. El resultado es un reflejo perfecto del cielo, especialmente hermoso al amanecer y al atardecer." data-consejo="Lleva botas impermeables y ropa que puedas mojar." data-img="img/card5.svg">Ver detalles</button></div></article></div><div class="col tarjeta" data-cat="lugares"><article class="card h-100"><img src="img/card6.svg" class="card-img-top" alt="Ilustración de Volcán Tunupa"><div class="card-body d-flex flex-column"><span class="badge etiqueta mb-2 align-self-start">Lugares</span><h2 class="h5 card-title">Volcán Tunupa</h2><p class="card-text">Volcán inactivo de más de 5.000 m que domina el norte del salar.</p><button type="button" class="btn btn-sol mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#detalle" data-titulo="Volcán Tunupa" data-texto="El Tunupa se alza al norte del salar y es uno de sus paisajes más reconocibles. En sus faldas hay comunidades, cuevas con momias y miradores sobre la llanura blanca." data-consejo="A esa altura, aclimátate un día antes de caminar." data-img="img/card6.svg">Ver detalles</button></div></article></div></div>
+<p id="vacio" class="d-none mt-4">No hay resultados en esta categoría.</p>
+</div></section>
+<div class="modal fade" id="detalle" tabindex="-1" aria-labelledby="detalleTitulo" aria-hidden="true"><div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content">
+<div class="modal-header"><h2 class="modal-title h4" id="detalleTitulo"></h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+<div class="modal-body"><img id="detalleImg" class="img-fluid rounded mb-3 w-100" alt=""><p id="detalleTexto"></p><p class="dato mb-0"><i class="bi bi-lightbulb me-2"></i><span id="detalleConsejo"></span></p></div>
+<div class="modal-footer"><a class="btn btn-sol" href="contacto.html">Consultar por este lugar</a><button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cerrar</button></div>
+</div></div></div>
+</main>
+<footer class="pie py-5">
+<div class="container">
+<div class="row g-4">
+<div class="col-md-6"><p class="h5">Uyuni Blanco</p><p class="mb-0">Guía de divulgación sobre el Salar de Uyuni, Potosí, Bolivia. Proyecto del examen final de Programación Web.</p></div>
+<div class="col-md-3"><p class="fw-semibold">Páginas</p><ul class="list-unstyled mb-0"><li><a href="index.html">Inicio</a></li><li><a href="nosotros.html">Nosotros</a></li><li><a href="catalogo.html">Catálogo</a></li><li><a href="recursos.html">Recursos</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+<div class="col-md-3"><p class="fw-semibold">Síguenos</p><a class="me-3 fs-4" href="https://www.facebook.com" aria-label="Facebook"><i class="bi bi-facebook"></i></a><a class="me-3 fs-4" href="https://www.instagram.com" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a class="fs-4" href="https://www.youtube.com" aria-label="YouTube"><i class="bi bi-youtube"></i></a></div>
+</div>
+<hr><p class="small mb-0">© <span id="anio">2026</span> Uyuni Blanco. Todos los derechos reservados.</p>
+</div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
